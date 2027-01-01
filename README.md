@@ -41,9 +41,9 @@ npm run dev
 
 ```
 Online-Learning-Website/
-├── client/     # Frontend application
-├── server/     # API and business logic
-├── docs/       # Design notes and specifications
+├── index.html      # Home page markup
+├── css/styles.css  # Home page styles
+├── js/script.js    # Home page interactions and course data
 └── README.md
 ```
 

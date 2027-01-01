@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnHub — Online Learning Platform</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Learn<span>Hub</span></a>
+      <nav class="nav" id="site-nav">
+        <a href="#hero">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#features">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="btn btn-ghost" id="login-btn">Log In</a>
+        <a href="#" class="btn btn-primary" id="signup-btn">Sign Up</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Learn new skills,<br />on your schedule.</h1>
+        <p>
+          Explore thousands of courses in programming, design, business, and more.
+          Learn at your own pace, from instructors around the world.
+        </p>
+        <form class="search-form" id="search-form" autocomplete="off">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="What do you want to learn today?"
+            aria-label="Search courses"
+          />
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+        <p class="search-feedback" id="search-feedback" role="status"></p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-card-icon">🎓</div>
+          <strong>10,000+ courses</strong>
+          <span>across 120 categories</span>
+        </div>
+        <div class="hero-card hero-card-alt">
+          <div class="hero-card-icon">👥</div>
+          <strong>2M+ learners</strong>
+          <span>learning every day</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features" id="features">
+    <div class="container">
+      <h2 class="section-title">Why learn with LearnHub</h2>
+      <p class="section-subtitle">Everything you need to go from beginner to job-ready.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h3>Expert-led courses</h3>
+          <p>Courses built and reviewed by industry professionals.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⏱️</div>
+          <h3>Learn at your pace</h3>
+          <p>Lifetime access to lessons on any device, anytime.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📝</div>
+          <h3>Quizzes & projects</h3>
+          <p>Practice with hands-on exercises and real projects.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏆</div>
+          <h3>Certificates</h3>
+          <p>Earn a certificate when you complete a course.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section class="section courses" id="courses">
+    <div class="container">
+      <h2 class="section-title">Popular courses</h2>
+      <p class="section-subtitle">A sample of what learners are taking right now.</p>
+      <div class="courses-grid" id="courses-grid">
+        <!-- Course cards are rendered by js/script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta-inner">
+      <h2>Start learning today</h2>
+      <p>Join millions of learners. Your first course is free.</p>
+      <a href="#" class="btn btn-light" id="cta-btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Stay in the loop</h2>
+      <p class="section-subtitle">Get new course announcements and learning tips.</p>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <input
+          type="email"
+          id="newsletter-email"
+          placeholder="you@example.com"
+          aria-label="Email address"
+          required
+        />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="form-message" id="form-message" role="status"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo logo-light">Learn<span>Hub</span></a>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#features">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="copyright">© <span id="year"></span> LearnHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Simple modal for Log In / Sign Up -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">×</button>
+      <h3 id="modal-title">Log In</h3>
+      <form id="modal-form" novalidate>
+        <label>
+          Email
+          <input type="email" id="modal-email" required placeholder="you@example.com" />
+        </label>
+        <label>
+          Password
+          <input type="password" id="modal-password" required placeholder="••••••••" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Continue</button>
+      </form>
+      <p class="form-message" id="modal-message" role="status"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
