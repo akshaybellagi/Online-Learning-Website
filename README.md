@@ -1,12 +1,22 @@
-# Online Learning Website
+# Online Learning Website (LearnHub)
 
 A web platform for delivering online courses: browsing a catalog, enrolling in courses, and consuming lessons.
 
-> **Status:** Early stage. This repository currently contains documentation only; application code is under development.
+> **Status:** Early stage. The static home page is implemented; further pages and a backend are under development.
 
-## Features (Planned)
+## Features
 
-- Course catalog with search and category filters
+Working today (home page, static front end):
+
+- Hero section with course search
+- Popular courses grid rendered from data in `js/script.js`
+- Feature highlights and call-to-action sections
+- Newsletter form with email validation (front end only)
+- Log In / Sign Up modal (demo only, no backend)
+- Responsive layout, including a hamburger menu on small screens
+
+Planned:
+
 - Course detail pages with syllabus and instructor info
 - User registration, login, and profile management
 - Enrollment and progress tracking
@@ -16,28 +26,38 @@ A web platform for delivering online courses: browsing a catalog, enrolling in c
 
 ## Tech Stack
 
-TBD. Candidate stack:
+Current front end: plain HTML, CSS, and vanilla JavaScript. No build tools or
+dependencies — open `index.html` directly in a browser.
+
+Planned backend stack:
 
 | Layer     | Technology |
 |-----------|------------|
-| Frontend  | React (or Next.js) |
 | Backend   | Node.js + Express |
 | Database  | PostgreSQL |
 | Auth      | JWT-based sessions |
 
 ## Getting Started
 
-Prerequisites: [Node.js](https://nodejs.org/) (LTS) and npm.
+No installation required for the current static page.
+
+1. Clone the repository.
+2. Open `index.html` in a browser, or serve the folder locally:
 
 ```bash
-# Once code is added, setup will follow this shape:
-git clone https://github.com/<your-org>/Online-Learning-Website.git
-cd Online-Learning-Website
+# from the repository root, with Python available:
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
+When a backend exists, setup will follow this shape:
+
+```bash
 npm install
 npm run dev
 ```
 
-## Project Structure (Planned)
+## Project Structure
 
 ```
 Online-Learning-Website/
